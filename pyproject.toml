@@ -1,0 +1,7 @@
+[project]
+name = "my-claude-project"
+version = "0.1.0"
+description = "カレントディレクトリのテキストファイルの行数・単語数をカウントするツール"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []

@@ -1,0 +1,4 @@
+The quick brown fox
+jumps over the lazy dog
+A classic pangram sentence
+used for testing purposes
